@@ -19,5 +19,5 @@ Everything on that page which is in brackets like these `{}`, should be replaced
 6. Ressource spawners has to be added by stand on the desired location and execute `/bw setspawner`
 7. Now set the game world. To do that you have to fly to the right upper corner of the map and type `/bw setregion {game} loc1` to set the first location. Now fly to the bottom left corner and execute `/bw setregion {game} loc2` to set the second location.
 8. Now its time to set the lobby. Switch to the world where the lobby should be, go to the location where the players will be teleported to and execute the `/bw setlobby` command.
-9. _Optional_ If you set "mainlobby-enabled" to _true_ in the configuration, you have to add the mainlobby. Go to the mainlobby location and execute `/bw setmainlobby` command.
+9. _Optional_ If you set "mainlobby-enabled" to **true** in the configuration, you have to add the mainlobby. Go to the mainlobby location and execute `/bw setmainlobby` command.
 10. **Now type `/bw save {game}` to save the game!** (If a error will show up, you forgot something!)
