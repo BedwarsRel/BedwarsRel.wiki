@@ -21,3 +21,7 @@ Everything on that page which is in brackets like these `{}`, should be replaced
 8. Now its time to set the lobby. Switch to the world where the lobby should be, go to the location where the players will be teleported to and execute the `/bw setlobby` command.
 9. _Optional_ If you set "mainlobby-enabled" to **true** in the configuration, you have to add the mainlobby. Go to the mainlobby location and execute `/bw setmainlobby` command.
 10. **Now type `/bw save {game}` to save the game!** (If a error will show up, you forgot something!)
+
+### IMPORTANT
+
+Every change you make to the game you have to save with `/bw save {game}`. This is consciously willed, because its not directly saved and when you did something wrong, it doesn't crash the game directly.
