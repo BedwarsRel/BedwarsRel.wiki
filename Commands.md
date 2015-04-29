@@ -1,6 +1,31 @@
 # Bedwars commands
 
-Here you can see all commands explained. You can see the arguments which are possible or needed for every command. Italic arguments (parameters) are optional. Any other argument (parameter) needs to be set!
+Here you can see all commands explained. You can see the arguments which are possible or needed for every command. Italic arguments (parameters) are optional. Any other argument (parameter) needs to be set!  
+***
+
+**Index**
+* [[/bw help|Commands#bw-help-page]]
+* [[/bw addgame|Commands#bw-addgame-name-minplayers]]
+* [[/bw removegame|Commands#bw-removegame-game]]
+* [[/bw setspawner|Commands#bw-setspawner-game-type]]
+* [[/bw addteam|Commands#bw-addteam-game-name-color-players]]
+* [[/bw save|Commands#bw-save-game]]
+* [[/bw setregion|Commands#bw-setregion-game-id]]
+* [[/bw join|Commands#bw-join-game]]
+* [[/bw setspawn|Commands#bw-setspawn-game-team]]
+* [[/bw setlobby|Commands#bw-setlobby-game]]
+* [[/bw setbed|Commands#bw-setbed-game-team]]
+* [[/bw leave|Commands#bw-leave]]
+* [[/bw reload|Commands#bw-reload]]
+* [[/bw list|Commands#bw-list]]
+* [[/bw regionname|Commands#bw-regionname-game]]
+* [[/bw removeteam|Commands#bw-removeteam-game-team]]
+* [[/bw clearspawner|Commands#bw-clearspawner-game]]
+* [[/bw gametime|Commands#bw-gametime-game-time]]
+* [[/bw stats|Commands#bw-stats-player]]
+* [[/bw start|Commands#bw-start-game]]  
+  
+***
 
 ## /bw help {_page_}
 This command displays information about every command of the plugin. OPs (administrators) or players with permission `bw.setup` getting administration commands displaying, too. Any other players will see any command with permission `bw.base`.
