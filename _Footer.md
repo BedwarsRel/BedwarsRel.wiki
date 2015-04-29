@@ -1,0 +1,1 @@
+&copy; 2015 by [Yannici](https://github.com/Yannici). All rights reserved.
