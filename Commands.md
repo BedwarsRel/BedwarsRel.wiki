@@ -49,7 +49,7 @@ Adds a team to the game.
 ### Arguments
 **game** text: The game of the team.  
 **name** text: The team name which will be displayed in Scoreboard and the team selection.  
-**color** teamcolor: The team color. Which team colors are available you can see on the [Teamcolor wiki page](https://github.com/Yannici/bedwars-reloaded/wiki/Teamcolor). The color is case-insensitive.  
+**color** teamcolor: The team color. Which team colors are available you can see on the [[Teamcolor wiki page|Teamcolor]]. The color is case-insensitive.  
 **players** numeric: The amount of players the team have space for.
 ***
 
@@ -182,3 +182,12 @@ Allows you to show your current bedwars stats. If the player got the `bw.otherst
 
 ### Arguments
 **player** text _optional_: (only for permission `bw.otherstats` or ops) The player for which the stats will be displayed.
+***
+
+## /bw start {game}
+It runs the game. This doesn't mean, that the game starts, but the game state will be change from stopped to waiting (lobby mode).
+
+**Permission** bw.setup
+
+### Arguments
+**game** text: The game which will start.
