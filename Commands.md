@@ -24,7 +24,7 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw gametime|Commands#bw-gametime-game-time]]
 * [[/bw stats|Commands#bw-stats-player]]
 * [[/bw start|Commands#bw-start-game]]  
-* [[/bw minplayers|Commands#bw-setminplayers-game-minplayers]]
+* [[/bw setminplayers|Commands#bw-setminplayers-game-minplayers]]
   
 ***
 
