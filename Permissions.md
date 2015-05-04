@@ -21,5 +21,6 @@ Allows players to execute global commands which are not related to bedwars (eg. 
 ***
 
 ## bw.otherstats
-Allows players to show other players' statistics by adding a player name as parameter to  `/bw stats {player}`  
+Allows players to show other players' statistics by adding a player name as parameter to  
+`/bw stats {player}`  
 **Default:** OP
