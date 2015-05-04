@@ -22,6 +22,21 @@ Everything on that page which is in brackets like these `{}`, should be replaced
 9. _Optional_ If you set "mainlobby-enabled" to **true** in the configuration, you have to add the mainlobby. Go to the mainlobby location and execute `/bw setmainlobby` command.
 10. **Now type `/bw save {game}` to save the game!** (If a error will show up, you forgot something!)
 
+## Setup game (bungeecord server)
+1. Create a bungeecord server for every game (arena/map).
+2. This bungeecord server should restart after shutdown, because the plugin will shutdown after every game. This could be done with following **example** script:  
+  
+    @echo off  
+    :restart  
+    java -Xms512M -Xmx1024M -XX:MaxPermSize=128M -jar spigot.jar  
+    timeout /t 10 /NOBREAK  
+    goto restart  
+    pause
+  
+  The `timeout /t 10 /NOBREAK` command will make the script waiting 10 seconds before the server will restart. This timeout can be used to interrupt the restart and closing the command line by hitting <kbd>CTRL</kbd> + <kbd>C</kbd>.
+
+3. Join the new bungeecord server and follow the [[Setup game (single server)|Instructions#setup-game-single-server]] instruction.
+
 ### IMPORTANT
 
 Every change you make to the game you have to save with `/bw save {game}`. This is consciously willed, because its not directly saved and when you did something wrong, it doesn't crash the game directly.
