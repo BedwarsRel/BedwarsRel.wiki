@@ -35,7 +35,7 @@ Everything on that page which is in brackets like these `{}`, should be replaced
   
   The `timeout /t 10 /NOBREAK` command will make the script waiting 10 seconds before the server will restart. This timeout can be used to interrupt the restart and closing the command line by hitting <kbd>CTRL</kbd> + <kbd>C</kbd>.
 
-3. Join the new bungeecord server and follow the [[Setup game (single server)|Instructions#setup-game-single-server]] instruction.
+3. Join the new bungeecord server and follow the [[Setup game (single server)|Instructions#setup-game-single-server]] instruction. **Important: Create one and only one game per server when bungeecord is enabled!** 
 
 ### IMPORTANT
 
