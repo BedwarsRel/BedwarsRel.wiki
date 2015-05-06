@@ -225,5 +225,5 @@ This command will change the minplayers of the game. When `lobbycountdown-rule` 
 **Permission** bw.setup
 
 ### Arguments
-**game** text: The game which minplayers will be changed.
+**game** text: The game which minplayers will be changed.  
 **minplayers** numeric: The amount of min players which have to be in lobby.
