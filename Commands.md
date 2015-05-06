@@ -217,6 +217,7 @@ It runs the game. This doesn't mean, that the game starts, but the game state wi
 
 ### Arguments
 **game** text: The game which will start.
+***
 
 ## /bw setminplayers {game} {minplayers}
 This command will change the minplayers of the game. When `lobbycountdown-rule` is set to `1` the `minplayers` will be used to start the countdown when the given amount of players has reached.
