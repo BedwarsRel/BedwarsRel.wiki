@@ -11,7 +11,7 @@ Everything on that page which is in brackets like these `{}`, should be replaced
 
 ## Setup game (single server)
 
-1. Make sure you imported a world (bedwars map) by using eg. Multiverse-Core or Multiworld
+1. Make sure you imported a world (bedwars map) by using Multiverse-Core or Multiworld
 2. Start to create your bedwars game with `/bw addgame`
 3. Now add your teams with `/bw addteam` command. You have to add at least 2 teams.
 4. Next, you have to set the spawns of the teams by stand on the desired location and execute the `/bw setspawn` command.
