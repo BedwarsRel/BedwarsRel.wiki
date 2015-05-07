@@ -40,9 +40,9 @@ Everything on that page which is in brackets like these `{}`, should be replaced
 4. Start and join the new bungeecord server and follow the [[Setup game (single server)|Instructions#setup-game-single-server]] instruction. **Important: Create one and only one game per server when bungeecord is enabled!** 
 
 ## Place Sign
-For creating a sign the sign have to match the following rule:
-**First line:** [bw]
-**Second line:** {game}
+For creating a sign the sign have to match the following rule:  
+**First line:** [bw]  
+**Second line:** {game}  
 
 After set the sign, it will convert to a bedwars join-sign!
 
