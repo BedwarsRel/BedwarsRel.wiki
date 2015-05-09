@@ -44,7 +44,7 @@ For creating a sign the sign have to match the following rule:
 **First line:** [bw]  
 **Second line:** {game}  
 
-After set the sign, it will convert to a bedwars join-sign!
+After placing the sign, it will convert to a bedwars join-sign!
 
 ### IMPORTANT
 
