@@ -7,26 +7,19 @@
 # ####### BEDWARS CONFIG ########
 # ##### CREATED BY YANNICI ######
 # ###############################
+# ###### EXPLANATION ABOUT ######
+# ##### EVERY CONFIGURATION #####
+# ### YOU CAN FIND ON GITHUB ####
+# ############ WIKI #############
+# ###############################
 
-## TYPE HELP ##
-# int: number (not decimal)
-# string: a normal text (in most cases you can use colorcodes with a beginning §)
-# boolean: true or false (IMPORTANT: true OR false ONLY)
-# list<?>: a list of type ? (? is the type of the list items)
-# byte: a int but limited between -128 ... 127
-# short: a int but limited between -32768 ... 32767
-# char: one character
-
-# Chat prefix system messages
-# type: string
-# Prefix for every chat message sent by the bedwars plugin
-chat-prefix: §7[§bBedWars§7]§f
+chat-prefix: "&7[&bBedWars&7]&f" 
 
 # Enabled Metrics
 # type: boolean
 # Plugin Metrics sending anonymous data about your server
 # to store statistics about the bedwars plugin. This is really
-# helpful for me (Yannici, the developer of bedwars). You can
+# helpful for me (Yannici, the developer of this plugin). You can
 # disable it anyway, that won't be a disadvantage
 plugin-metrics: true
 
@@ -41,6 +34,25 @@ gamelength: 60
 # The lobby time defines how long you have to
 # wait in the lobby until the game starts (when enough players) in seconds.
 lobbytime: 60
+
+# Explode Behaviour
+explodes:
+    # Destroy world blocks
+    # type: boolean
+    # Set to true to allow destroying region blocks
+    # Set to false to prevent block destroying in region
+    destroy-worldblocks: false
+    
+    # Destroy beds
+    # type: boolean
+    # Set to true, to allow players to destroy beds with tnt
+    destroy-beds: false
+    
+    # Block drops
+    # type: boolean
+    # If set to true, blocks will be dropping on explosions
+    # on false, exploded blocks won't drop anything
+    drop-blocking: false
 
 # Countdown start rule
 # Type: int
@@ -64,7 +76,7 @@ gameoverdelay: 10
 # type: char
 # The prefix character which indicates to chat
 # to all ingame players (not only team)
-chat-to-all-prefix: '@'
+chat-to-all-prefix: "@"
 
 # Statistic-Configuration
 statistics:
@@ -207,14 +219,14 @@ bungeecord:
     hubserver: hub
 
 ### Message of the Day configuration
-### Type: string (colorcodes with §)
+### Type: string (colorcodes with &)
 ### Here you can specify the MOTDs which should be used
 ### at this bedwars server of your bungeecord server-farm.
 ### Useful for bedwars join signs in your lobby
     motds:
-        lobby: §a[Lobby]
-        running: §1[Running]
-        stopped: §c[Stopped]
+        lobby: "&a[Lobby]"
+        running: "&1[Running]"
+        stopped: "&c[Stopped]"
         
 ### Localization (language)
 ### Type: string (length: 2)
@@ -222,13 +234,6 @@ bungeecord:
 ### Check the plugin description for possible languages!
 ### The fallback language is en (english).
 locale: en
-
-# Permissions
-permissions:
-### VIP can start
-### Type: boolean
-### Defines if VIP-Users can force start a game!
-    vipCanStart: false
 
 # Ressources config
 ressource:
@@ -244,13 +249,13 @@ ressource:
 ###   type: int
 ###   The stack amount the item should have
 ###  name:
-###   type: string (color codes with §)
+###   type: string (color codes with &)
 ###   The name for the ressource which will be displayed
 ###  enchants:
 ###   key: Has to be the enchant-ID or enchant-name!
 ###   value: The level of the enchant
 ###  lore:
-###   type: list<string> (colorcodes with §)
+###   type: list<string> (colorcodes with &)
 ###   The lores this item should have
 ###  meta:
 ###   type: short (potion) or byte (any other item)
@@ -259,23 +264,53 @@ ressource:
         item: CLAY_BRICK
         spawn-interval: 1000
         amount: 2
-        name: §4Bronze
+        name: "&4Bronze"
     iron:
         item: IRON_INGOT
         spawn-interval: 8000
         amount: 1
-        name: §7Iron
+        name: "&7Iron"
     gold:
         item: GOLD_INGOT
         spawn-interval: 15000
         amount: 1
-        name: §6Gold
+        name: "&6Gold"
 
 # Check Updates
 # type: boolean
 # Allow check for updates every 30 minutes when server running
 # or when plugin gets enabled
 check-updates: true
+
+# Special items
+specials:
+    # Rescue platform settings
+    rescue-platform:
+        # Remove platform time
+        # type: int
+        # The time in seconds when the platform will be break after using
+        # the rescue platform
+        break-time: 10
+        
+        # Using wait time
+        # type: int
+        # The seconds how long a player has to wait until he can 
+        # use a rescue platform again
+        using-wait-time: 20
+        
+# Sign configuration
+# You can use following placeholder (colors with &):
+# $gamename$ - display game name
+# $regionname$ - display region name
+# $maxplayers$ - display max players amount (color overwrite when full)
+# $currentplayers$ - display current players in game (color overwrite when full)
+# $status$ - display current game status (lobby, running or waiting)
+# $title$ - display bedwars title (sign.firstline of locale file)
+sign:
+    first-line: '$title$'
+    second-line: '$regionname$'
+    third-line: 'Players &7[&b$currentplayers$&7/&b$maxplayers$&7]'
+    fourth-line: '$status$'
 
 ### SHOP ###
 ### NOT ALLOWED CATEGORY MATERIAL: SLIME_BALL, SNOW_BALL
@@ -303,13 +338,13 @@ check-updates: true
 #########   type: int
 #########   The stack amount the item should have
 #########  name:
-#########   type: string (colorcodes with §)
+#########   type: string (colorcodes with &)
 #########   A specific name for the item
 #########  enchants:
 #########   key: Has to be the enchant-ID or enchant-name!
 #########   value: The level of the enchant
 #########  lore:
-#########   type: list<string> (colorcodes with §)
+#########   type: list<string> (colorcodes with &)
 #########   The lores this item should have
 #########  meta:
 #########   type: short (potion) or byte (any other item)
@@ -319,7 +354,7 @@ check-updates: true
 shop:
     armor:
         item: DIAMOND_CHESTPLATE
-        name: Rüstung
+        name: Rüstung 
         order: 10
         lore:
             - Protect yourself with armor! Click here.
@@ -624,6 +659,16 @@ shop:
                 amount: 1
               reward:
                 item: 130
+                amount: 1
+            - item1:
+                name: '&cRettungsplattform'
+                lore:
+                    - Rette dich vor dem Abstürzen
+                    - mit der Rettungsplattform
+                item: IRON_INGOT
+                amount: 10
+              reward:
+                item: 369
                 amount: 1
     drinks:
         item: POTION
