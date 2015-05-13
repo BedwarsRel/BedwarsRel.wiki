@@ -11,7 +11,7 @@ Allows to setup and maintain every game (should be administrators/ops).
 ***
 
 ## bw.vip.*
-Allows players to use all vip features (see children)
+Allows players to use all vip features (see children)  
 **Default:** OP
 
 ### Children
