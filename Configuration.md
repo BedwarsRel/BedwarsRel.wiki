@@ -13,6 +13,15 @@
 # ############ WIKI #############
 # ###############################
 
+# # TYPE HELP # #
+# int: number (not decimal)
+# string: a normal text (in most cases you can use colorcodes with a beginning §)
+# boolean: true or false (IMPORTANT: true OR false ONLY)
+# list<?>: a list of type ? (? is the type of the list items)
+# byte: a int but limited between -128 ... 127
+# short: a int but limited between -32768 ... 32767
+# char: one character
+
 chat-prefix: "&7[&bBedWars&7]&f" 
 
 # Enabled Metrics
