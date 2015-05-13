@@ -10,9 +10,17 @@ Allows to setup and maintain every game (should be administrators/ops).
 **Default:** OP
 ***
 
-## bw.vip
-Allows players to join full games and force start games.  
+## bw.vip.*
+Allows players to use all vip features (see children)
 **Default:** OP
+
+### Children
+
+**bw.vip.force**  
+Allows to force start a game with the `diamond` in the inventory  
+  
+**bw.vip.joinfull**  
+Allows vip to join full games/lobbies and kick a random non-vip player.
 ***
 
 ## bw.cmd
