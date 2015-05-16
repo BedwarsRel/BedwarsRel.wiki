@@ -74,7 +74,9 @@ explodes:
 # Countdown start options:
 # 0 = If all teams got min. 1 player, the game start countdown starts
 # 1 = If min. X (addgame parameter) players joined the game, game countdown starts
-lobbycountdown-rule: 0
+# 2 = If min. X (addgame parameter) players joined the game and more than 1 team got players 
+#     (or players without team are enough to fill teams without players), game countdown starts
+lobbycountdown-rule: 2
 
 # Friendly Fire
 # Type: boolean (true or false)
@@ -92,6 +94,12 @@ gameoverdelay: 10
 # The prefix character which indicates to chat
 # to all ingame players (not only team)
 chat-to-all-prefix: "@"
+
+# Seperate game chat
+# type: boolean
+# Configure to false if players in games can read all messages of server
+# Configure to true if players receive only game messages
+seperate-game-chat: true
 
 # Statistic-Configuration
 statistics:
@@ -359,8 +367,8 @@ player-settings:
 
     # Shop: One Stack on shift click
     # type: boolean
-    # Only one full stack when doing a shift click
-    # to buy items. This prevents directly full inventory
+    # Only one full stack when doing a shift click to buy items.
+    # Player can change that in shop, this is just a default
     one-stack-on-shift: false
 
 ### SHOP ###
