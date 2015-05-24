@@ -354,6 +354,16 @@ specials:
         # use a rescue platform again
         using-wait-time: 20
         
+        # Item
+        # type: int or string
+        # The name or id of the item which should be used for the rescue platform
+        item: BLAZE_ROD
+        
+        # Can break
+        # type: boolean
+        # If true, the rescue platform can be breaked by other players.
+        can-break: false
+        
     # Trap settings
     trap:
         # Trap duration in seconds
@@ -407,6 +417,7 @@ specials:
         # Trap shows particles
         # type: boolean
         # Set to true, when trap effects should generate particles around the player
+        # Only in versions higher or equal 1.8
         show-particles: true
         
         # Trap play sound
