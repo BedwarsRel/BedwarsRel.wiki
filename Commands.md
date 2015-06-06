@@ -151,7 +151,7 @@ This command reloads the configuration and locale files. When you delete the con
 **Permission** bw.setup
 
 ### Arguments
-**_type_** enum: games;config;locale;all
+**type** enum _optional_: games;config;locale;all
 ***
 
 ## /bw list
