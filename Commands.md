@@ -14,7 +14,7 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw join|Commands#bw-join-game]]
 * [[/bw setspawn|Commands#bw-setspawn-game-team]]
 * [[/bw setlobby|Commands#bw-setlobby-game]]
-* [[/bw setbed|Commands#bw-setbed-game-team]]
+* [[/bw settarget|Commands#bw-setbed-game-team]]
 * [[/bw leave|Commands#bw-leave]]
 * [[/bw reload|Commands#bw-reload]]
 * [[/bw list|Commands#bw-list]]
@@ -126,14 +126,14 @@ Sets the lobby location of a given game. The lobby has to be on a other world th
 **game** text: The game which gets the lobby set.
 ***
 
-## /bw setbed {game} {team}
-This command allows to set the bed for team. This is needed for every team. To set a bed you have to stand on a bed or targeting one.
+## /bw settarget {game} {team}
+This command allows to set the target-block for team. This is needed for every team. To set a target you have to stand on or target a block which is the type of the configured block-type.
 
 **Permission** bw.setup
 
 ### Arguments
-**game** text: The game of the team which gets the bed set.  
-**team** text: The team which gets the bed set.
+**game** text: The game of the team which gets the target set.  
+**team** text: The team which gets the target set.
 ***
 
 ## /bw leave
@@ -145,13 +145,13 @@ Leaves the current game
 _No arguments_
 ***
 
-## /bw reload
-This command reloads the configuration and locale files. When you delete the config/locale file(s) they will be regenerated with the defaults of the current plugin version. **Careful:** All games will be unloaded and  players getting kicked from the game.
+## /bw reload {_type_}
+This command reloads the configuration and locale files. When you delete the config/locale file(s) they will be regenerated with the defaults of the current plugin version. When using a parameter you can choose what should be reloaded. See the arguments to find out what parameters you are able to use. **Careful:** When using _games_ parameter or no parameter, all games will be unloaded and all players will be kicked out of the games.
 
 **Permission** bw.setup
 
 ### Arguments
-_No arguments_
+**_type_** enum: games;config;locale;all
 ***
 
 ## /bw list
