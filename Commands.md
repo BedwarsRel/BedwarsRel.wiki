@@ -16,7 +16,7 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw setlobby|Commands#bw-setlobby-game]]
 * [[/bw settarget|Commands#bw-settarget-game-team]]
 * [[/bw leave|Commands#bw-leave]]
-* [[/bw reload|Commands#bw-reload]]
+* [[/bw reload|Commands#bw-reload-type]]
 * [[/bw list|Commands#bw-list]]
 * [[/bw regionname|Commands#bw-regionname-game]]
 * [[/bw removeteam|Commands#bw-removeteam-game-team]]
