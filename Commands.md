@@ -14,7 +14,7 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw join|Commands#bw-join-game]]
 * [[/bw setspawn|Commands#bw-setspawn-game-team]]
 * [[/bw setlobby|Commands#bw-setlobby-game]]
-* [[/bw settarget|Commands#bw-setbed-game-team]]
+* [[/bw settarget|Commands#bw-settarget-game-team]]
 * [[/bw leave|Commands#bw-leave]]
 * [[/bw reload|Commands#bw-reload]]
 * [[/bw list|Commands#bw-list]]
