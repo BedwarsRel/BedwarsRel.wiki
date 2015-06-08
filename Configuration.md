@@ -44,6 +44,13 @@ global-messages: true
 # the game will end without a winner.
 gamelength: 60
 
+# Override player display name
+# type: boolean
+# If true, all player display names will be overwritten (prefix etc. will be removed)
+# If false, it'll try to change the name color only, but will leave prefix which maybe causes
+# wrong colors in tablist or chat
+overwrite-names: false
+
 # Lobby Time
 # Type: int
 # The lobby time defines how long you have to
@@ -60,6 +67,28 @@ ingame-chatformat-all: "[$all$] <$team$>$player$: $msg$"
 # type: string
 # The chat format for the normal ingame chat between team-players
 ingame-chatformat: "<$team$>$player$: $msg$"
+
+# The main game block
+# type: string or int
+# The block which should be the main block for the game (respawn block)
+game-block: BED_BLOCK
+
+# Save game records
+# type: boolean
+# If true, the time records for every game will be stored.
+store-game-records: true
+
+# Save game records holder
+# type: boolean
+# If true, the record holders will be saved and displayed
+store-game-records-holder: true
+
+# Bed sound
+# type: string
+# The sound which should be played when a bed will be destroyed
+# Which sound are available you can find here: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+# (in the Enum Constant Summery)
+bed-sound: ENDERDRAGON_GROWL
 
 # Explode Behaviour
 explodes:
@@ -159,6 +188,11 @@ statistics:
         # type: int
         # Sets the score which all team-players gets when a lose
         lose: 0
+        
+        # New record set
+        # type: int
+        # Sets the score which all team-players gets when they made a new record
+        record: 100
     
 # Database (currently only mysql) configuration
 database:
@@ -380,6 +414,54 @@ specials:
         # The block-type which should be used for the rescue platform
         block: GLASS
         
+    # Protection wall settings
+    protection-wall:
+        # Break time
+        # type: int
+        # The time in seconds when the wall should be removed again or
+        # 0 when the wall shouldn't be breaked again
+        break-time: 0
+    
+        # Wait time 
+        # type: int
+        # The wait time in seconds a player has to wait until he can
+        # use a protection wall again or 0 if protection walls can be activated anytime
+        wait-time: 20
+        
+        # Can break wall
+        # type: boolean
+        # If true, the wall can be breaked by other players or
+        # false if it shouldn't be breakable
+        can-break: true
+        
+        # Interact item
+        # type: int or string
+        # The item id or string which indicates which item should be in the
+        # hand to execute the protection wall on interaction
+        item: BRICK
+        
+        # Wall type
+        # type: int or string
+        # The item-type which should be used for the wall. Should be 
+        # a real block!
+        block: SANDSTONE
+        
+        # Wall width
+        # type: int
+        # The width in blocks the wall should be
+        # !! ODD ONLY !!
+        width: 5
+        
+        # Wall height
+        # type: int
+        # The height in blocks the wall should be
+        height: 3
+        
+        # Distance to player
+        # type: int
+        # The distance in blocks the wall should be away from the player
+        distance: 2
+        
     # Magnetshoe settings
     magnetshoe:
         # Knockback probability
@@ -391,6 +473,23 @@ specials:
         # type: item (boots only!!!)
         # The boots which are used as magnetshoe
         boots: IRON_BOOTS
+        
+    # Warp-Powder settings
+    warp-powder:
+        # Show particles
+        # type: boolean
+        # If true, particles will be shown
+        show-particles: true
+        
+        # Particles type
+        # type: string
+        # Decide which particles should be used at teleport.
+        particle: fireworksSpark
+        
+        # Teleport time
+        # type: int
+        # The time in seconds a teleportation should need
+        teleport-time: 6
         
     # Trap settings
     trap:
@@ -521,6 +620,7 @@ shop:
         item: DIAMOND_CHESTPLATE
         name: Rüstung 
         order: 10
+        permission: bw.base
         lore:
             - Protect yourself with armor! Click here.
         offers:
@@ -599,6 +699,7 @@ shop:
         item: DIAMOND_SWORD
         name: Schwerter
         order: 20
+        permission: bw.base
         lore:
             - Click here to get sword for attacking your enemies
         offers:
@@ -659,6 +760,7 @@ shop:
         item: 261
         name: Bögen
         order: 30
+        permission: bw.base
         lore:
             - Prove yourself as a marksman with these wonderful bows
         offers:
@@ -717,6 +819,7 @@ shop:
         item: GRILLED_PORK
         name: Essen
         order: 40
+        permission: bw.base
         lore:
             - Are you hungry? Get something to eat.
         offers: 
@@ -742,6 +845,7 @@ shop:
         item: DIAMOND_PICKAXE
         name: Spitzhacken
         order: 50
+        permission: bw.base
         lore:
             - Destroy others blocks? Use these pickaxes.
         offers:
@@ -773,6 +877,7 @@ shop:
         item: SANDSTONE
         name: Blöcke
         order: 60
+        permission: bw.base
         lore:
             - Get to the others! Possible with blocks.
         offers:
@@ -811,6 +916,7 @@ shop:
         item: TNT
         name: Nützliche Sachen
         order: 70
+        permission: bw.base
         lore:
             - Looking for useful stuff? Here are some!
         offers:
@@ -856,12 +962,34 @@ shop:
                 lore:
                     - Tritt ein Gegner drauf, wirst du informiert
                     - "und er kann sich nur eingeschränkt bewegen."
-                item: 132
+                item: 287
+                amount: 1
+            - item1:
+                item: CLAY_BRICK
+                amount: 64
+              reward:
+                name: '&4Schutzmauer'
+                lore:
+                    - "Aktiviere es und erhalte sofort eine"
+                    - "5x3 große Mauer vor dir!"
+                item: BRICK
+                amount: 1
+            - item1:
+                item: IRON_INGOT
+                amount: 7
+              reward:
+                name: '&fTeleportationspuder'
+                lore:
+                    - "Aktiviere dieses Pulver und du wirst"
+                    - "in 6 Sekunden an den Spawn teleportiert."
+                    - "Achtung: Bewegen bricht den Vorgang ab!"
+                item: 289
                 amount: 1
     drinks:
         item: POTION
         name: Tränke
         order: 80
+        permission: bw.base
         lore:
             - Not enough? Use these potions and you'll feel better!
         offers:
