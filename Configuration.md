@@ -90,6 +90,101 @@ store-game-records-holder: true
 # (in the Enum Constant Summery)
 bed-sound: ENDERDRAGON_GROWL
 
+# Player drops
+# type: boolean
+# If true, player will drop his items
+player-drops: false
+
+# Place in liquid
+# type: boolean
+# If true, it's possible to set blocks in liquid (like water, lava ...)
+# If false, it will be prevented to set blocks in liquid
+place-in-liquid: true
+
+# Breakable blocks
+# type: list<int> or list<string>
+# Defines the block types which are allowed to break
+breakable-blocks:
+    - none
+
+# Titles configuration (only compatible with >= 1.8)
+titles:
+    # Win title
+    win:
+        # Enable win title (default: true)
+        # type: boolean
+        # If true, the title configured in this section will be displayed
+        enabled: true
+        
+        # Title Fade-In time
+        # type: double
+        # The time how long the title fade-in should take in seconds
+        title-fade-in: 1.5
+        
+        # Title Stay time
+        # type: double
+        # The time how long the title will stay in seconds
+        title-stay: 5.0
+        
+        # Title Fade-Out time
+        # type: double
+        # The time how long the title fade-out should take in seconds
+        title-fade-out: 2.0
+        
+        # SubTitle Fade-In time
+        # type: double
+        # The time how long the subtitle fade-in should take in seconds
+        subtitle-fade-in: 1.5
+        
+        # SubTitle Stay time
+        # type: double
+        # The time how long the subtitle will stay in seconds
+        subtitle-stay: 5.0
+        
+        # SubTitle Fade-Out time
+        # type: double
+        # The time how long the subtitle fade-out should take in seconds
+        subtitle-fade-out: 2.0
+    
+    # Map title with builder    
+    map:
+        # Enable map title (default: false)
+        # type: boolean
+        # If true, a title will be displayed on start
+        # with the region name displayed and if set, the builder
+        # as subtitle. (/bw setbuilder {game})
+        enabled: false
+        
+        # Title Fade-In time
+        # type: double
+        # The time how long the title fade-in should take in seconds
+        title-fade-in: 1.5
+        
+        # Title Stay time
+        # type: double
+        # The time how long the title will stay in seconds
+        title-stay: 2.0
+        
+        # Title Fade-Out time
+        # type: double
+        # The time how long the title fade-out should take in seconds
+        title-fade-out: 1.5
+        
+        # SubTitle Fade-In time
+        # type: double
+        # The time how long the subtitle fade-in should take in seconds
+        subtitle-fade-in: 1.5
+        
+        # SubTitle Stay time
+        # type: double
+        # The time how long the subtitle will stay in seconds
+        subtitle-stay: 2.0
+        
+        # SubTitle Fade-Out time
+        # type: double
+        # The time how long the subtitle fade-out should take in seconds
+        subtitle-fade-out: 1.5
+
 # Explode Behaviour
 explodes:
     # Destroy world blocks
@@ -122,6 +217,12 @@ lobbycountdown-rule: 2
 # Type: boolean (true or false)
 # Sets if friendlyfire is enabled (damage team mates)
 friendlyfire: false
+
+# Prevent breaking under team mate
+# type: boolean
+# If true, you can break the block right under a team-member
+# If false, it will be prevented to break block under team-member
+friendlybreak: true
 
 # Game over delay
 # Type: int
@@ -280,23 +381,29 @@ endgame:
 
 # Bungeecord configurations
 bungeecord:
-### Enable Bungeecord
-### Type: boolean
-### Set to true to enable bungeecord compatibility. Set to false when you have
-### a single server and don't use bungeecord.
+  # Enable Bungeecord
+  # Type: boolean
+  # Set to true to enable bungeecord compatibility. Set to false when you have
+  # a single server and don't use bungeecord.
     enabled: false
 
-### Bungeecord Hubserver
-### Type: string
-### The name of the hub/main server of the bungeecord server-farm. This will be
-### the server where the player will be teleported when they leave.
+  # Bungeecord Hubserver
+  # Type: string
+  # The name of the hub/main server of the bungeecord server-farm. This will be
+  # the server where the player will be teleported when they leave.
     hubserver: hub
+    
+  # Use spigot restart
+  # type: boolean
+  # If true, it tries to use spigot's /restart command
+  # If spigot isn't running, it will just stop the server
+    spigot-restart: true
 
-### Message of the Day configuration
-### Type: string (colorcodes with &)
-### Here you can specify the MOTDs which should be used
-### at this bedwars server of your bungeecord server-farm.
-### Useful for bedwars join signs in your lobby
+  # Message of the Day configuration
+  # Type: string (colorcodes with &)
+  # Here you can specify the MOTDs which should be used
+  # at this bedwars server of your bungeecord server-farm.
+  # Useful for bedwars join signs in your lobby
     motds:
         lobby: "&a[Lobby]"
         running: "&1[Running]"
@@ -353,9 +460,15 @@ ressource:
 
 # Check Updates
 # type: boolean
-# Allow check for updates every 30 minutes when server running
-# or when plugin gets enabled
+# Allow check for updates and automatically download the new update
+# and save it to the update folder of your server
 check-updates: true
+
+# Update infos
+# type: boolean
+# If true, you will get information when a new update will be downloaded
+# If false, you won't notice when a update was downloaded
+update-infos: true
 
 # Reward commands
 # It is prerequisite that every command can be executed from the console (sender).
