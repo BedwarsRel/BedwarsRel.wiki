@@ -229,6 +229,7 @@ This command will change the minplayers of the game. When `lobbycountdown-rule` 
 ### Arguments
 **game** text: The game which minplayers will be changed.  
 **minplayers** numeric: The amount of min players which have to be in lobby.
+***
 
 ## /bw setbuilder {game} {name}
 This command will set the builder name of the map. This is relevant only in **1.8** or higher, because it will display only in the title when game starts.
@@ -238,6 +239,7 @@ This command will set the builder name of the map. This is relevant only in **1.
 ### Arguments
 **game** text: The game which builder will be changed.  
 **name** numeric: The name of the builder with possible color codes (&)
+***
 
 ## /bw setgameblock {game} {blocktype}
 This command will change the target/respawn block of the given game. There won't be beds to destroy anymore, but _{blocktype}_ blocks. The target of the teams are now to destroy these blocks, not beds anymore.
