@@ -25,8 +25,8 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw stats|Commands#bw-stats-player]]
 * [[/bw start|Commands#bw-start-game]]  
 * [[/bw setminplayers|Commands#bw-setminplayers-game-minplayers]]
-* [[/bw setminplayers|Commands#bw-setbuilder-game-name]]
-* [[/bw setminplayers|Commands#bw-setgameblock-game-blocktype]]
+* [[/bw setbuilder|Commands#bw-setbuilder-game-name]]
+* [[/bw setgameblock|Commands#bw-setgameblock-game-blocktype]]
   
 ***
 
