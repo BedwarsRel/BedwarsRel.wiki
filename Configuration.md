@@ -57,6 +57,12 @@ overwrite-names: false
 # wait in the lobby until the game starts (when enough players) in seconds.
 lobbytime: 60
 
+# Chat format (waiting)
+# type: string
+# The chat format for messages in lobby (waiting mode) when
+# player is not in a team
+lobby-chatformat: "$player$: $msg$"
+
 # Chat format (all)
 # type: string
 # The chat format for messages which will be sent to all ingame players
@@ -467,7 +473,7 @@ check-updates: true
 # Update infos
 # type: boolean
 # If true, you will get information when a new update will be downloaded
-# If false, you won't notice when a update was downloaded
+# If false, you won't get noticed when a update was downloaded
 update-infos: true
 
 # Reward commands
