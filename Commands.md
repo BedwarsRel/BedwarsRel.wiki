@@ -150,10 +150,12 @@ _No arguments_
 ## /bw reload {_type_}
 This command reloads the configuration and locale files. When you delete the config/locale file(s) they will be regenerated with the defaults of the current plugin version. When using a parameter you can choose what should be reloaded. See the arguments to find out what parameters you are able to use. **Careful:** When using _games_ parameter or no parameter, all games will be unloaded and all players will be kicked out of the games.
 
+_Since the shop was excluded into an extra file, you can use **shop** as parameter to reload the shop instead of **config**_
+
 **Permission** bw.setup
 
 ### Arguments
-**type** enum _optional_: games;config;locale;all
+**type** enum _optional_: games;shop;config;locale;all
 ***
 
 ## /bw list
