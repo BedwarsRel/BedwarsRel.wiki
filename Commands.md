@@ -251,3 +251,22 @@ This command will change the target/respawn block of the given game. There won't
 ### Arguments
 **game** text: The game which builder will be changed.  
 **blocktype** numeric/text: The name or id of the block type.
+***
+
+## /bw setautobalance {game} {value}
+This command will set the autobalance for the given game. When autobalance is enabled players can't select a team. The system will autobalance the players to the teams.
+
+**Permission** bw.setup
+
+### Arguments
+**game** text: The game which should get autobalance on/off
+**value** boolean: You can write "on,true,1" to turn on and "off,false,0" to turn off.
+***
+
+## /bw kick {player}
+Kicks a given player from the current game. Only possible when in the same game as the player.
+
+**Permission** bw.kick
+
+### Arguments
+**player** text: The player which should get kicked.
