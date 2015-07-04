@@ -38,6 +38,11 @@ plugin-metrics: true
 # in global chat
 global-messages: true
 
+# Global autobalance
+# type: boolan
+# Enables autobalancing in every game
+global-autobalance: false
+
 # Game length
 # Type: int
 # The time the game should maximum run (in minutes). When the countdown expires
@@ -50,6 +55,12 @@ gamelength: 60
 # If false, it'll try to change the name color only, but will leave prefix which maybe causes
 # wrong colors in tablist or chat
 overwrite-names: false
+
+# Add teamname in tablist
+# type: boolean
+# Adds the teamname before the player name 
+# in the tablist
+teamname-on-tab: true
 
 # Lobby Time
 # Type: int
@@ -112,6 +123,33 @@ place-in-liquid: true
 # Defines the block types which are allowed to break
 breakable-blocks:
     - none
+    
+# Scoreboard settings
+scoreboard:
+    # Format for scoreboard teams (bed destroyed)
+    # type: string
+    # The format how the teams on the scoreboard will be displayed
+    # Possible placeholders:
+    # - $status$ (bed status => destroyed/not destroyed)
+    # - $team$ (Colored team name)
+    format-bed-destroyed: "&c$status$ $team$"
+    
+    # Format for scoreboard teams (bed alive)
+    # type: string
+    # The format how the teams on the scoreboard will be displayed
+    # Possible placeholders:
+    # - $status$ (bed status => destroyed/not destroyed)
+    # - $team$ (Colored team name)
+    format-bed-alive: "&a$status$ $team$"
+    
+    # Format for scoreboard title
+    # type: string
+    # The format for the scoreboard title (above teams)
+    # Possible placeholders:
+    # - $game$ (game name)
+    # - $region$ (game's region- or worldname)
+    # - $time$ (the countdown-timer)
+    format-title: "&e$region$&f - $time$"
 
 # Titles configuration (only compatible with >= 1.8)
 titles:
@@ -749,5 +787,5 @@ player-settings:
     # type: boolean
     # Only one full stack when doing a shift click to buy items.
     # Player can change that in shop, this is just a default
-    one-stack-on-shift: false
+    one-stack-on-shift: false             
 ```
