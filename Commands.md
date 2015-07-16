@@ -29,6 +29,7 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw setgameblock|Commands#bw-setgameblock-game-blocktype]]
 * [[/bw setautobalance|Commands#bw-setautobalance-game-value]]
 * [[/bw kick|Commands#bw-kick-player]]
+* [[/bw addteamjoin|Commands#bw-addteamjoin-game-team]]
   
 ***
 
