@@ -32,6 +32,7 @@ Allows players to execute global commands which are not related to bedwars (eg. 
 Allows players to show other players' statistics by adding a player name as parameter to  
 `/bw stats {player}`  
 **Default:** OP
+***
 
 ## bw.kick
 Allows players to kick other players from the game using /bw kick {player}
