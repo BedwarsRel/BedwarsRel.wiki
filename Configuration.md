@@ -22,7 +22,7 @@
 # short: a int but limited between -32768 ... 32767
 # char: one character
 
-chat-prefix: "&7[&bBedWars&7]&f" 
+chat-prefix: "&7[&bBedWars&7]&f"
 
 # Enabled Metrics
 # type: boolean
@@ -60,7 +60,19 @@ overwrite-names: false
 # type: boolean
 # Adds the teamname before the player name 
 # in the tablist
-teamname-on-tab: true
+teamname-on-tab: false
+
+# Teamname after player name
+# type: boolean
+# If true, the teamname will be added behind the player name
+# in chat messages. If false, teamname won't be visible
+teamname-in-chat: false
+
+# Show hearts on death
+# type: boolean
+# If true the remaining hearts of the killing player
+# will be displayed in the chat. If false, it is not visible
+hearts-on-death: true
 
 # Lobby Time
 # Type: int
@@ -123,6 +135,43 @@ place-in-liquid: true
 # Defines the block types which are allowed to break
 breakable-blocks:
     - none
+
+# Join team with entity config
+jointeam-entity:
+    # Team name visible
+    # type: boolean
+    # Should the name of the team be displayed above
+    # the entity? If so: true, if not: false
+    show-name: true
+
+# Lobby Scoreboard settings
+lobby-scoreboard:
+    # Lobby scoreboard title
+    # type: string
+    # The title of the lobby scoreboard
+    # Placeholders:
+    #   $regionname$ = Region name (or map name)
+    #   $gamename$   = Name of the game
+    #   $players$    = Current number of players
+    #   $maxplayers$ = The maximum players for this game
+    title: "&eBEDWARS"
+    
+    # Lobby scoreboard content
+    # type: List<string>
+    # The content of the lobby scoreboard (list of texts)
+    # Use " " (see example) for an empty row
+    # Placeholders:
+    #   $regionname$ = Region name (or map name)
+    #   $gamename$   = Name of the game
+    #   $players$    = Current number of players
+    #   $maxplayers$ = The maximum players for this game
+    content:
+        - " "
+        - "&fMap: &2$regionname$"
+        - "&fPlayers: &2$players$&f/&2$maxplayers$"
+        - " "
+        - "&fWaiting ..."
+        - " "
     
 # Scoreboard settings
 scoreboard:
@@ -471,6 +520,7 @@ bungeecord:
         lobby: "&a[Lobby]"
         running: "&1[Running]"
         stopped: "&c[Stopped]"
+        full: "&c[Full]"
         
 ### Localization (language)
 ### Type: string (length: 2)
