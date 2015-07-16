@@ -35,5 +35,5 @@ Allows players to show other players' statistics by adding a player name as para
 ***
 
 ## bw.kick
-Allows players to kick other players from the game using /bw kick {player}
+Allows players to kick other players from the game using /bw kick {player}  
 **Default:** OP
