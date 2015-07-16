@@ -272,3 +272,14 @@ Kicks a given player from the current game. Only possible when in the same game 
 
 ### Arguments
 **player** text: The player which should get kicked.
+***
+
+## /bw addteamjoin {game} {team}
+This allows you to set an entity, which can be used as team selection. How to use this command? Just execute it with correct parameters. After that do a right click on the target entity, which should represent the team selection. When done, the entity gets (if configured to be visible) the teamname over his head or body. When players in lobby, they can right click that entity to join the specific team.
+
+**Permission** bw.setup
+
+### Arguments
+**game** text: The game of the team selection entity
+**team** text: The team name which the entity should represent
+***
