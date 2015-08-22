@@ -284,3 +284,21 @@ This allows you to set an entity, which can be used as team selection. How to us
 **game** text: The game of the team selection entity
 **team** text: The team name which the entity should represent
 ***
+
+## /bw addholo
+This adds a holographic statistic at the current player's location.
+
+**Permission** bw.setup
+
+### Arguments
+_No arguments_
+***
+
+## /bw removeholo
+After executing this command, the player can right-click the holographic statistic to remove it.
+
+**Permission** bw.setup
+
+### Arguments
+_No arguments_
+***
