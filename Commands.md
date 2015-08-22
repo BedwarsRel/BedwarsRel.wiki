@@ -30,6 +30,8 @@ Here you can see all commands explained. You can see the arguments which are pos
 * [[/bw setautobalance|Commands#bw-setautobalance-game-value]]
 * [[/bw kick|Commands#bw-kick-player]]
 * [[/bw addteamjoin|Commands#bw-addteamjoin-game-team]]
+* [[/bw addholo|Commands#bw-addholo]]
+* [[/bw removeholo|Commands#bw-removeholo]]
   
 ***
 
