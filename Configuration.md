@@ -39,9 +39,14 @@ plugin-metrics: true
 global-messages: true
 
 # Global autobalance
-# type: boolan
+# type: boolean
 # Enables autobalancing in every game
 global-autobalance: false
+
+# Global chat after end
+# type: boolean
+# When true, after game ends all players + spectators can chat
+global-chat-after-end: true
 
 # Game length
 # Type: int
@@ -49,12 +54,35 @@ global-autobalance: false
 # the game will end without a winner.
 gamelength: 60
 
-# Override player display name
+# Override player name
 # type: boolean
 # If true, all player display names will be overwritten (prefix etc. will be removed)
 # If false, it'll try to change the name color only, but will leave prefix which maybe causes
 # wrong colors in tablist or chat
 overwrite-names: false
+
+# Holographic Stats configs
+holographic-stats:
+    # Show prefx
+    # type: boolean
+    # If true, the bedwars prefix will be shown on the bedwars
+    # holographic stats.
+    show-prefix: false
+    
+    # Statistic names color
+    # type: string
+    # The color of the statistic names (like "Kills", "Deaths" ...)
+    name-color: "&7"
+    
+    # Statstic value color
+    # type: string
+    # The color of the statistic values
+    value-color: "&e"
+    
+    # Statistics headline
+    # type: string
+    # Leave the headline empty to remove the headline
+    head-line: "Your &eBEDWARS&f stats"
 
 # Add teamname in tablist
 # type: boolean
@@ -73,6 +101,11 @@ teamname-in-chat: false
 # If true the remaining hearts of the killing player
 # will be displayed in the chat. If false, it is not visible
 hearts-on-death: true
+
+# Die on void damage
+# type: boolean
+# If true, player will die directly when get damage from void
+die-on-void: false
 
 # Lobby Time
 # Type: int
@@ -553,6 +586,9 @@ ressource:
 ###  name:
 ###   type: string (color codes with &)
 ###   The name for the ressource which will be displayed
+###  spread:
+###   type: double
+###   How far the items should spread on drop
 ###  enchants:
 ###   key: Has to be the enchant-ID or enchant-name!
 ###   value: The level of the enchant
@@ -566,16 +602,19 @@ ressource:
         item: CLAY_BRICK
         spawn-interval: 1000
         amount: 1
+        spread: 1.0
         name: "&4Bronze"
     iron:
         item: IRON_INGOT
         spawn-interval: 10000
         amount: 1
+        spread: 1.0
         name: "&7Iron"
     gold:
         item: GOLD_INGOT
         spawn-interval: 20000
         amount: 1
+        spread: 1.0
         name: "&6Gold"
 
 # Check Updates
