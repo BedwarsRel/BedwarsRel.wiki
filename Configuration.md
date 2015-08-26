@@ -1,3 +1,8 @@
+# Bedwars configuration
+
+## Default configuration
+
+```yml
 # ###############################
 # ####### BEDWARS CONFIG ########
 # ##### CREATED BY YANNICI ######
@@ -889,3 +894,4 @@ player-settings:
     # Only one full stack when doing a shift click to buy items.
     # Player can change that in shop, this is just a default
     one-stack-on-shift: false             
+```
