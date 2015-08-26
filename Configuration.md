@@ -1,8 +1,3 @@
-# Bedwars Configuration
-
-## Default configuration
-
-```yaml
 # ###############################
 # ####### BEDWARS CONFIG ########
 # ##### CREATED BY YANNICI ######
@@ -60,6 +55,11 @@ gamelength: 60
 # If false, it'll try to change the name color only, but will leave prefix which maybe causes
 # wrong colors in tablist or chat
 overwrite-names: false
+
+# Gamemode in lobby
+# type: int
+# The gamemode which should the players have in lobby
+lobby-gamemode: 0
 
 # Holographic Stats configs
 holographic-stats:
@@ -400,6 +400,11 @@ statistics:
     # type: boolean
     # Set to true to enable statistics. Otherwise set to false
     enabled: false
+    
+    # Show on game end
+    # type: boolean
+    # If true, the stats will be displayed after the game ends
+    show-on-game-end: true
     
     # Achievements storage type
     # type: string
@@ -884,4 +889,3 @@ player-settings:
     # Only one full stack when doing a shift click to buy items.
     # Player can change that in shop, this is just a default
     one-stack-on-shift: false             
-```
