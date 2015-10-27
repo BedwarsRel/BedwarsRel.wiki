@@ -264,7 +264,7 @@ This command will set the autobalance for the given game. When autobalance is en
 **Permission** bw.setup
 
 ### Arguments
-**game** text: The game which should get autobalance on/off
+**game** text: The game which should get autobalance on/off  
 **value** boolean: You can write "on,true,1" to turn on and "off,false,0" to turn off.
 ***
 
