@@ -280,18 +280,18 @@ shop:
                 item: CLAY_BRICK
                 amount: 4
               reward:
-                item: IRON_PICKAXE
+                item: WOODEN_PICKAXE
                 amount: 1
                 enchants:
-                    35: 1
+                    32: 1
             - item1:
                 item: IRON_INGOT
                 amount: 2
               reward:
-                item: IRON_PICKAXE
+                item: STONE_PICKAXE
                 amount: 1
                 enchants:
-                    35: 2
+                    32: 3
             - item1:
                 item: GOLD_INGOT
                 amount: 1
@@ -299,7 +299,7 @@ shop:
                 item: IRON_PICKAXE
                 amount: 1
                 enchants:
-                    35: 3
+                    32: 5
     blocks:
         item: SANDSTONE
         name: Blöcke
@@ -349,7 +349,7 @@ shop:
         offers:
             - item1:
                 item: IRON_INGOT
-                amount: 3
+                amount: 7
               reward:
                 item: TNT
                 amount: 1
@@ -372,8 +372,8 @@ shop:
                 item: 130
                 amount: 1
             - item1:
-                item: IRON_INGOT
-                amount: 15
+                item: GOLD_INGOT
+                amount: 3
               reward:
                 name: '&cRettungsplattform'
                 lore:
@@ -413,8 +413,8 @@ shop:
                 item: 289
                 amount: 1
             - item1:
-                item: GOLD_INGOT
-                amount: 10
+                item: BRICK
+                amount: 64
               reward:
                 name: '&cTNT-Schaf'
                 lore:
@@ -454,7 +454,7 @@ shop:
                 meta: 8194
             - item1:
                 item: GOLD_INGOT
-                amount: 1
+                amount: 7
               reward:
                 item: 373
                 amount: 1
