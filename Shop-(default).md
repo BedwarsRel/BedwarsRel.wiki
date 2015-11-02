@@ -257,14 +257,14 @@ shop:
                 item: GRILLED_PORK
                 amount: 2
             - item1:
-                item: IRON_INGOT
-                amount: 2
+                item: GOLD_INGOT
+                amount: 3
               reward:
                 item: 322
                 amount: 1
             - item1:
-                item: GOLD_INGOT
-                amount: 5
+                item: CLAY_BRICK
+                amount: 10
               reward:
                 item: 297
                 amount: 10
@@ -413,7 +413,7 @@ shop:
                 item: 289
                 amount: 1
             - item1:
-                item: BRICK
+                item: CLAY_BRICK
                 amount: 64
               reward:
                 name: '&cTNT-Schaf'
