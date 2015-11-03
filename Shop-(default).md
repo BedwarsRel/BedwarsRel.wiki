@@ -291,7 +291,7 @@ shop:
                 item: STONE_PICKAXE
                 amount: 1
                 enchants:
-                    32: 3
+                    32: 2
             - item1:
                 item: GOLD_INGOT
                 amount: 1
@@ -299,7 +299,7 @@ shop:
                 item: IRON_PICKAXE
                 amount: 1
                 enchants:
-                    32: 5
+                    32: 3
     blocks:
         item: SANDSTONE
         name: Blöcke
@@ -372,8 +372,8 @@ shop:
                 item: 130
                 amount: 1
             - item1:
-                item: GOLD_INGOT
-                amount: 3
+                item: IRON_INGOT
+                amount: 15
               reward:
                 name: '&cRettungsplattform'
                 lore:
@@ -413,8 +413,8 @@ shop:
                 item: 289
                 amount: 1
             - item1:
-                item: CLAY_BRICK
-                amount: 64
+                item: GOLD_BRICK
+                amount: 10
               reward:
                 name: '&cTNT-Schaf'
                 lore:
