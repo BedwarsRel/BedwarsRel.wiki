@@ -20,16 +20,18 @@ If you experience a bug or need support, please feel free to [create a new issue
 - **Problem**
  - instruction: please give us a verbose description (see general information above)
 
-Thank you for your cooperation. Feel free to copy this preset into your new issue:
+Thank you for your cooperation. Feel free to copy this preset into your new issue and edit the ``VARIABLES`` which gives you a need output after saving the issue:
 ```md
+### General Information
 - **Version of BedwarsRel**: ``VERSION``
 - **Server Setup**: ``SERVER-SETUP``
 - **Installed plugins**: ``PLUGIN1, PLUGIN2, ...``
 - **shop.yml**: [shop.yml](LINK-TO-PASTEBIN)
 - **config.yml**:  [config.yml](LINK-TO-PASTEBIN)
 - **Errors on the Console**: [logfile](LINK-TO-PASTEBIN)
-- **Problem**:
 
+### Problem
+YOUR-VERY-VERY-VERBOSE-DESCRIPTION
 ```
 
 # Feature Request
