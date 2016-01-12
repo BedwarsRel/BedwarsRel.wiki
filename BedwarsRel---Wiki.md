@@ -1,9 +1,4 @@
-# BedwarsRel - Wiki
-
 Welcome to the wiki. That wiki will show you how this minecraft minigame-plugin works and how to setup a own bedwars game on your server. The wiki includes a step by step instruction and is very easy to understand for newbies.
-
-**Now start to navigate through the wiki!**
-
 
 ## Setup
 
@@ -26,3 +21,5 @@ Welcome to the wiki. That wiki will show you how this minecraft minigame-plugin 
 
 ## Support
 - [Planned and Declined Features](https://github.com/Yannici/bedwars-reloaded/wiki/Planned-and-declined-Features)
+
+![](https://github.com/Yannici/bedwars-reloaded/blob/master/logo.png)
