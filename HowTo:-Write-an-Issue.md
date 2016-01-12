@@ -1,4 +1,7 @@
-# Bug or Support Request
+# General Information
+A good issue has more than a couple of words. Be as verbose as possible. The faster we know what you are talking about the more likely it is that we can help you out fast. Please write in English (yes, we also speak German), but non-German speakers should also understand what you are talking about, because then bug reports, support requests and feature requests won't be duplicated all the time.
+
+# Bug Report or Support Request
 If you experience a bug or need support, please feel free to [create a new issue](https://github.com/Yannici/bedwars-reloaded/issues/new). Please make sure, you provide us with the following details:
 - **Version of BedwarsRel**
   - example: ``1.2.7`` (if you are using a release build)
@@ -8,6 +11,27 @@ If you experience a bug or need support, please feel free to [create a new issue
 - **Installed plugins**
   - example: ``Multiverse-Core``, ``PEX``, ``WorldEdit``, ``WorldGuard``, and many more…
 - **shop.yml**
-  - instruction: please upload your shop.yml on [pastebin](http://pastebin.com) and give us the link to your file
+  - instruction: please upload your shop.yml on [pastebin](http://pastebin.com) and provide us with the link.
 - **config.yml**
-  - instruction: please upload your config.yml on [pastebin](http://pastebin.com) and give us the link to your file
+  - instruction: please upload your config.yml on [pastebin](http://pastebin.com) and provide us with the link. make sure to censor your database credentials.
+- **Errors on the Console**
+  - possible values: ``no errors on console``, ``yes``
+  - instruction: if yes, please upload your console output on [pastebin](http://pastebin.com) and provide us with the link.
+- **Problem**
+ - instruction: please give us a verbose description (see general information above)
+
+Thank you for your cooperation. Feel free to copy this preset into your new issue:
+```md
+- **Version of BedwarsRel**: ``VERSION``
+- **Server Setup**: ``SERVER-SETUP``
+- **Installed plugins**: ``PLUGIN1, PLUGIN2, ...``
+- **shop.yml**: [shop.yml](LINK-TO-PASTEBIN)
+- **config.yml**:  [config.yml](LINK-TO-PASTEBIN)
+- **Errors on the Console**: [logfile](LINK-TO-PASTEBIN)
+- **Problem**:
+
+```
+
+# Feature Request
+If you have an idea for a great new feature, please feel free to [create a new issue](https://github.com/Yannici/bedwars-reloaded/issues/new). But first make sure you neither find your idea on the
+[planned and declined features list](https://github.com/Yannici/bedwars-reloaded/wiki/Planned-and-declined-Features) nor in one of the other [issues](https://github.com/Yannici/bedwars-reloaded/issues) (just use the searchbar). Also make sure you are running the [latest build](http://ci.yannici.de/job/BedwarsRel/lastBuild/) and the feature really hasn't been implemented yet.
