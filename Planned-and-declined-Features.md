@@ -8,7 +8,6 @@
 # Product Backlog (Requested Features)
 | Feature | Issue |
 |-----------------------|-----------------------|
-| ?? | [#166](https://github.com/Yannici/bedwars-reloaded/issues/166) |
 | Achievements | [#73](https://github.com/Yannici/bedwars-reloaded/issues/73) |
 | Blindness on Map Teleport | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Bungeecord: Kick Message | [#279](https://github.com/Yannici/bedwars-reloaded/issues/279) |
