@@ -20,6 +20,7 @@
 | Leave Time | [#158](https://github.com/Yannici/bedwars-reloaded/issues/158) |
 | Lobby: Custom Inventory Items | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Lobby: Disable Opening Inventories | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
+| Lobby: Stats Item |[#219](https://github.com/Yannici/bedwars-reloaded/issues/219) |
 | Map Voting | [#183](https://github.com/Yannici/bedwars-reloaded/issues/183) |
 | Multiple Team Spawns | [#97](https://github.com/Yannici/bedwars-reloaded/issues/97) |
 | Permission: Full Team Selection | [#133](https://github.com/Yannici/bedwars-reloaded/issues/133) |
