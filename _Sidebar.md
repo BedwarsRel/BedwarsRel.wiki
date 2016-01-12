@@ -17,6 +17,7 @@
     - [Implementing WebStats](https://github.com/Yannici/bedwars-reloaded/wiki/Webstats)
 
 **Support**
+- [HowTo: Write an Issue](https://github.com/Yannici/bedwars-reloaded/wiki/HowTo:-Write-an-Issue)
 - [Planned and Declined Features](https://github.com/Yannici/bedwars-reloaded/wiki/Planned-and-declined-Features)
 
 **Links**
