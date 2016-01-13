@@ -2,7 +2,7 @@
 A good issue has more than a couple of words. Be as verbose as possible. The faster we know what you are talking about the more likely it is that we can help you out fast. Please write in English (yes, we also speak German), but non-German speakers should also understand what you are talking about, because then bug reports, support requests and feature requests won't be duplicated all the time.
 
 # Bug Report or Support Request
-If you experience a bug or need support, please feel free to [create a new issue](https://github.com/Yannici/bedwars-reloaded/issues/new). Please make sure, you provide us with the following details:
+If you experience a bug or need support, please feel free to [create a new issue](https://github.com/Yannici/bedwars-reloaded/issues/new). If you think, you found a bug, we would like you to find out first, if the problem is really caused by BedwarsRel. That means there might be incompatibilities with other plugins. So before posting the issue, remove all the other plugins on your server (except the dependencies like Multiverse-Core) and check if the error is still there. If yes or if it's a simple support question and you are going to create an issue, please make sure, you provide us with the following details:
 - **Version of BedwarsRel**
   - example: ``1.2.7`` (if you are using a release build)
   - example: ``1.2.8 Build 248`` (if you are using a Jenkins build)
