@@ -1,9 +1,8 @@
 # Planned Features
 | Feature | Issue | Milestone |
 |-----------------------|-----------------------|-----------------------|
-| Permission: Stopped Game | [#239](https://github.com/Yannici/bedwars-reloaded/issues/239) | 1.2.8 |
-| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.2.9 |
-| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.2.9 |
+| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.0 |
+| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.3.0 |
 
 # Product Backlog (Requested Features)
 | Feature | Issue |
