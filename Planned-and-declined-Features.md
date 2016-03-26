@@ -1,8 +1,8 @@
 # Planned Features
 | Feature | Issue | Milestone |
 |-----------------------|-----------------------|-----------------------|
-| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.0 |
-| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.3.0 |
+| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.1 |
+| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.3.1 |
 
 # Product Backlog (Requested Features)
 | Feature | Issue |
@@ -11,7 +11,9 @@
 | Blindness on Map Teleport | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Bungeecord: Kick Message | [#279](https://github.com/Yannici/bedwars-reloaded/issues/279) |
 | Command: Set Countdown | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
+| Command: /bw join for other players | [#468](https://github.com/Yannici/bedwars-reloaded/issues/468) |
 | Compatibility: PEX Chat Prefix | [#283](https://github.com/Yannici/bedwars-reloaded/issues/283) |
+| Counter in Arena | [#468](https://github.com/Yannici/bedwars-reloaded/issues/468) |
 | Crafting (Spawner Items) | [#181](https://github.com/Yannici/bedwars-reloaded/issues/181) |
 | Custom Shop | [#172](https://github.com/Yannici/bedwars-reloaded/issues/172) |
 | GUI Setup | [#121](https://github.com/Yannici/bedwars-reloaded/issues/121) |
@@ -48,6 +50,7 @@
 | Team Name in Messages | [#198](https://github.com/Yannici/bedwars-reloaded/issues/198) |
 | Time and Weather Client Side | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Time: Fade Lobby to Game Time | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
+| Traps more configurable | [#406](https://github.com/Yannici/bedwars-reloaded/issues/406) |
 | Villager Custom Entity | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
 | Villager: Disable Movement | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 
