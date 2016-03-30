@@ -16,7 +16,7 @@ Allows players to use all vip features (see children)
 
 ### Children
 
-**bw.vip.force**  
+**bw.vip.forcestart**  
 Allows to force start a game with the `diamond` in the inventory  
   
 **bw.vip.joinfull**  
