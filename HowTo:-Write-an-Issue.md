@@ -6,6 +6,7 @@ If you experience a bug or need support, please feel free to [create a new issue
 - **Version of BedwarsRel**
   - example: ``1.2.7`` (if you are using a release build)
   - example: ``1.2.8 Build 248`` (if you are using a Jenkins build)
+- **Version of Spigot**
 - **Server Setup**
   - possible values: ``Single Server``, ``Bungeecord``
 - **Installed plugins**
@@ -24,6 +25,7 @@ Thank you for your cooperation. Feel free to copy this preset into your new issu
 ```md
 ### General Information
 - **Version of BedwarsRel**: ``VERSION``
+- **Version of Spigot**: ``VERSION``
 - **Server Setup**: ``SERVER-SETUP``
 - **Installed plugins**: ``PLUGIN1, PLUGIN2, ...``
 - **shop.yml**: [shop.yml](LINK-TO-PASTEBIN)
