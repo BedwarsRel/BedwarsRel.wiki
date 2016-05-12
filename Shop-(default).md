@@ -28,6 +28,7 @@ shop:                                              # just something to start sho
       - type: CLAY_BRICK                           # # # # # add an itemstack here, use a material (type)
         amount: 2                                  # # # # #   and give information about the amount being offered
 ```
+You can find a list of materials (type) you can use on https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
 
 ## Example with two (or more) categories
 
@@ -90,3 +91,23 @@ shop:
         amount: 2
                                                   # feel free to add more offers...
 ```
+
+## Examples of special itemstacks (enchantments or potions)
+
+### Enchanted Items
+
+```yml
+    - reward:                                # simply start with a new reward
+      - type: IRON_SWORD                     # specify the item type as normal
+        amount: 1                            # as well as the amount
+        meta:                                # now it's getting tricky…
+          ==: ItemMeta                       # we need to use ItemMeta here
+          meta-type: UNSPECIFIC              # meta-type is "unspecific" since everything is pretty normal here
+          enchants:                          # let's get started with the "enchants" section
+            DAMAGE_ALL: 2                    # and add a first enchantment and its level
+            DURABILITY: 3                    # and a second one (or even more)
+      price:                                 # the price part is as usual
+      - type: IRON_INGOT
+        amount: 2
+```
+You can find a list of enchantments (enchants) you can use on https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html
