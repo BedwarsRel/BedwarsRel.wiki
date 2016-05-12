@@ -26,5 +26,67 @@ shop:                                              # just something to start sho
         amount: 2                                  # # # # #   and give information about the amount being offered
       price:                                       # # # # price is the item the player needs to give for buying
       - type: CLAY_BRICK                           # # # # # add an itemstack here, use a material (type)
-        amount: 2                                  # # # # #   and give information about the amount being 
+        amount: 2                                  # # # # #   and give information about the amount being offered
+```
+
+## Example with two (or more) categories
+
+```yml
+shop:
+  blocks:                                         # here is where your first category starts
+    item: SANDSTONE
+    name: "Blocks"
+    order: 10
+    permission: bw.base
+    lore:
+    - "Get to the others! Possible with blocks."
+    offers:                                       # how to add more offers to the offer section is being explained below
+    - reward:
+      - type: STAINED_CLAY
+        amount: 2
+      price:
+      - type: CLAY_BRICK
+        amount: 2
+  swords:                                         # here is where your second category starts
+    item: DIAMOND_SWORD
+    name: "Swords"
+    order: 20
+    permission: bw.base
+    lore:
+    - "Get a sword for attacking your enemies"
+    offers:                                       # how to add more offers to the offer section is being explained below
+    - reward:
+      - type: IRON_SWORD
+        amount: 1
+      price:
+      - type: GOLD_INGOT
+        amount: 3
+                                                  # feel free to add more categories...
+```
+
+## Example with two (or more) offers in a category
+
+```yml
+shop:
+  blocks:
+    item: SANDSTONE
+    name: "Blocks"
+    order: 10
+    permission: bw.base
+    lore:
+    - "Get to the others! Possible with blocks."
+    offers:                                       # "offers" is a list. you can add multiple offers here.
+    - reward:                                     # first offer (with all information - see "General Structure")
+      - type: STAINED_CLAY
+        amount: 2
+      price:
+      - type: CLAY_BRICK
+        amount: 2
+    - reward:                                     # second offer (with all information - see "General Structure")
+      - type: ENDER_STONE
+        amount: 2
+      price:
+      - type: IRON_INGOT
+        amount: 2
+                                                  # feel free to add more offers...
 ```
