@@ -118,30 +118,127 @@ You can find a list of enchantments (enchants) you can use on https://hub.spigot
 
 ## List of BedwarsRel's Special Items
 
+Feel free to modify `display-name` or `lore` or `price` values, but better keep the rest as it is.
+
 ### Magnet Shoe
 
-`…`
+```yml
+    - reward:
+      - type: IRON_BOOTS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: "Magnet-Shoes"
+          lore:
+          - "Wear those shoes and have a 75%"
+          - "chance of getting no knock back!"
+      price:
+      - type: IRON_INGOT
+        amount: 6
+      - type: GOLD_INGOT
+        amount: 1
+```
 
 ### Protection Wall
 
-`…`
+```yml
+    - reward:
+      - type: BRICK
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: "Protection Wall"
+          lore:
+          - "Use a protection wall to instantely"
+          - "create a wall in front of you!"
+      price:
+      - type: CLAY_BRICK
+        amount: 64
+```
 
 ### Rescue Platform
 
-`…`
+```yml
+    - reward:
+      - type: BLAZE_ROD
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: "Rescue Platform"
+          lore:
+          - "Protect yourself from falling into"
+          - "void with a rescue platform"
+      price:
+      - type: IRON_INGOT
+        amount: 15
+```
 
 ### TNT Sheep
 
-`…`
+```yml
+    - reward:
+      - type: MONSTER_EGG
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: "TNT-Sheep"
+          lore:
+          - "Use the TNT-Sheep! It will"
+          - "walk towards your closest enemy"
+          - "and explode within 8 seconds!"
+          internal: H4sIAAAAAAAAAONiYOBi4HTNK8ksqQxJTOdgYMpMYWANzkhNLWBgAAABt1TGHQAAAA==
+      price:
+      - type: GOLD_INGOT
+        amount: 10
+```
 
 ### Tracker
 
-`…`
+```yml
+    - reward:
+      - type: COMPASS
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: "Tracker"
+          lore:
+          - "Track the closest enemy around you!"
+      price:
+      - type: IRON_INGOT
+        amount: 5
+```
 
 ### Trap
 
-`…`
+```yml
+    - reward:
+      - type: STRING
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: "Trap"
+          lore:
+          - "Get informed if an enemy steps on your trap"
+          - "and your enemy won't be able to move properly."
+      price:
+      - type: IRON_INGOT
+        amount: 3
+```
 
 ### Warp Powder
 
-`…`
+```yml
+    - reward:
+      - type: SULPHUR
+        meta:
+          ==: ItemMeta
+          meta-type: UNSPECIFIC
+          display-name: "Warp Powder"
+          lore:
+          - "When using this powder you'll get"
+          - "teleported to you spawn point within 6 seconds"
+          - "Warning: Any movement will stop the process"
+      price:
+      - type: IRON_INGOT
+        amount: 7
+```
