@@ -111,3 +111,37 @@ shop:
         amount: 2
 ```
 You can find a list of enchantments (enchants) you can use on https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html
+
+### Potions
+
+`…`
+
+## List of BedwarsRel's Special Items
+
+### Magnet Shoe
+
+`…`
+
+### Protection Wall
+
+`…`
+
+### Rescue Platform
+
+`…`
+
+### TNT Sheep
+
+`…`
+
+### Tracker
+
+`…`
+
+### Trap
+
+`…`
+
+### Warp Powder
+
+`…`
