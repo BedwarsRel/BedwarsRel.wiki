@@ -128,7 +128,7 @@ You can find a list of enchantments (enchants) you can use on https://hub.spigot
       - type: GOLD_INGOT
         amount: 1
 ```
-You can extend those potions with prefixing the `potion-type` with `long_` and increase the potion level with prefixing `strong_`.
+`potion-type` indicates which potion is getting offered. You can extend those potions with prefixing the `potion-type` with `long_` and increase the potion level with prefixing `strong_`.
 ```yml
     - reward:
       - type: POTION
