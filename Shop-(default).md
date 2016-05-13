@@ -92,6 +92,28 @@ shop:
                                                   # feel free to add more offers...
 ```
 
+## Example with two trade items in one offer
+
+```yml
+shop:
+  blocks:
+    item: SANDSTONE
+    name: "Blocks"
+    order: 10
+    permission: bw.base
+    lore:
+    - "Get to the others! Possible with blocks."
+    offers:                                       
+    - reward:
+      - type: STAINED_CLAY
+        amount: 2
+      price:                                      # you can add one or two items to that price list:
+      - type: CLAY_BRICK                          # players need to give 2 CLAY_BRICK
+        amount: 2
+      - type: IRON_INGOT                          # -and- 2 IRON_INGOT
+        amount: 2
+```
+
 ## Examples of special itemstacks (enchantments or potions)
 
 ### Enchanted Items
