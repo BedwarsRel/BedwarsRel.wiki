@@ -95,7 +95,7 @@ shop:
 ## Examples of special itemstacks (enchantments or potions)
 
 ### Enchanted Items
-
+*Example: Iron Sword with Sharpness 2 and Durability 3*
 ```yml
     - reward:                                # simply start with a new reward
       - type: IRON_SWORD                     # specify the item type as normal
@@ -114,7 +114,99 @@ You can find a list of enchantments (enchants) you can use on https://hub.spigot
 
 ### Potions
 
-`…`
+#### Simple Way
+
+*Example: Potion of Strength*
+```yml
+    - reward:
+      - type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: strength
+      price:
+      - type: GOLD_INGOT
+        amount: 1
+```
+You can extend those potions with prefixing the `potion-type` with `long_` and increase the potion level with prefixing `strong_`.
+```yml
+    - reward:
+      - type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: long_strength
+      price:
+      - type: GOLD_INGOT
+        amount: 1
+```
+```yml
+    - reward:
+      - type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          potion-type: strong_strength
+      price:
+      - type: GOLD_INGOT
+        amount: 1
+```
+Same works for other potions like `swiftness` or `regeneration` or `...`: `strong_swiftness` / `long_swiftness` / `...`
+
+#### Advanced Way
+
+For advanced users, there is a possibility to create potions with individual effects. You can add multiple effects with different durations and much more configuration options.
+
+*Example: Potion of Strength (like above, but the advanced way)*
+```yml
+    - reward:
+      - type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          display-name: "Potion of Strength I"
+          custom-effects:
+          - ==: PotionEffect
+            effect: 5
+            duration: 3600
+            amplifier: 0
+            ambient: true
+            has-particles: true
+      price:
+      - type: GOLD_INGOT
+        amount: 1
+```
+
+Let's create an OP Potion and add a regeneration effect next to the strength effect:
+
+*Example: OP Potion*
+```yml
+    - reward:
+      - type: POTION
+        meta:
+          ==: ItemMeta
+          meta-type: POTION
+          display-name: "OP Potion"
+          custom-effects:
+          - ==: PotionEffect                      # Strength Effect
+            effect: 5
+            duration: 3600
+            amplifier: 0
+            ambient: true
+            has-particles: true
+          - ==: PotionEffect                      # Regeneration Effect
+            effect: 10
+            duration: 3600
+            amplifier: 0
+            ambient: true
+            has-particles: true
+      price:
+      - type: GOLD_INGOT
+        amount: 20
+```
+You can find a list of possible effect ids (`effect`) you can use on
+http://minecraft-helpandinfo.weebly.com/potion-effects-ids.html
+
 
 ## List of BedwarsRel's Special Items
 
