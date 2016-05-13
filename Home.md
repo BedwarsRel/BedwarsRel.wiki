@@ -6,7 +6,7 @@
 
 #### Configuration Files
 - [config.yml](https://github.com/Yannici/bedwars-reloaded/wiki/Configuration)
-- [shop.yml](https://github.com/Yannici/bedwars-reloaded/wiki/Shop-(default))
+- [shop.yml](https://github.com/Yannici/bedwars-reloaded/wiki/shop.yml)
 
 #### Admin-Information
 - [Commands](https://github.com/Yannici/bedwars-reloaded/wiki/Commands)
