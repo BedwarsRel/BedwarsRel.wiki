@@ -151,6 +151,9 @@ You can find a list of enchantments (enchants) you can use on https://hub.spigot
         amount: 1
 ```
 `potion-type` indicates which potion is getting offered. You can extend those potions with prefixing the `potion-type` with `long_` and increase the potion level with prefixing `strong_`.
+You can find a table of possible potion-types (`potion-type`) you can use on
+http://minecraft.gamepedia.com/Potion#Item_data
+
 ```yml
     - reward:
       - type: POTION
