@@ -1,8 +1,8 @@
 # Planned Features
 | Feature | Issue | Milestone |
 |-----------------------|-----------------------|-----------------------|
-| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.1 |
-| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.3.1 |
+| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.2 |
+| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.3.2 |
 
 # Product Backlog (Requested Features)
 | Feature | Issue |
