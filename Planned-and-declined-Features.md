@@ -1,8 +1,9 @@
 # Planned Features
 | Feature | Issue | Milestone |
 |-----------------------|-----------------------|-----------------------|
-| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.2 |
-| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.3.2 |
+| Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.3 |
+| Sound on Team Destroy | [#180](https://github.com/Yannici/bedwars-reloaded/issues/180) | 1.3.3 |
+| Shop: Multiple rewards | [#321](https://github.com/Yannici/bedwars-reloaded/issues/321) | 1.3.4 |
 
 # Product Backlog (Requested Features)
 | Feature | Issue |
@@ -17,7 +18,6 @@
 | Crafting (Spawner Items) | [#181](https://github.com/Yannici/bedwars-reloaded/issues/181) |
 | Custom Shop | [#172](https://github.com/Yannici/bedwars-reloaded/issues/172) |
 | GUI Setup | [#121](https://github.com/Yannici/bedwars-reloaded/issues/121) |
-| Leave Time | [#158](https://github.com/Yannici/bedwars-reloaded/issues/158) |
 | Lobby: Custom Inventory Items | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Lobby: Disable Opening Inventories | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Lobby: Stats Item |[#219](https://github.com/Yannici/bedwars-reloaded/issues/219) |
@@ -31,7 +31,6 @@
 | Scoreboard: Destroyed Teams | [#214](https://github.com/Yannici/bedwars-reloaded/issues/214) |
 | Scoreboard: Hide empty Teams | [#213](https://github.com/Yannici/bedwars-reloaded/issues/213) |
 | Signs: Multiple Games behind Sign | [#266](https://github.com/Yannici/bedwars-reloaded/issues/266) |
-| Sound on Team Destroy | [#180](https://github.com/Yannici/bedwars-reloaded/issues/180) |
 | Sound: Game Start | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Sound: Global Sound for Warppowder and Trap | [#311](https://github.com/Yannici/bedwars-reloaded/issues/311) |
 | Spawner only when Player close | [#175](https://github.com/Yannici/bedwars-reloaded/issues/175) |
@@ -47,7 +46,6 @@
 | Special Item: Parachute | [#135](https://github.com/Yannici/bedwars-reloaded/issues/135) |
 | Special Item: Second "Respawn Block" | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
 | Special Item: Slow Block | [#135](https://github.com/Yannici/bedwars-reloaded/issues/135) |
-| Team Name in Messages | [#198](https://github.com/Yannici/bedwars-reloaded/issues/198) |
 | Time and Weather Client Side | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Time: Fade Lobby to Game Time | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Traps more configurable | [#406](https://github.com/Yannici/bedwars-reloaded/issues/406) |
