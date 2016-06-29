@@ -362,5 +362,5 @@ Feel free to modify `display-name` or `lore` or `price` values, but better keep 
 
 ## For those who read until here
 
-Have a look at the following little HTML-shop.yml-generator: http://yannici.github.io/bedwars-reloaded/shop-generator/.
+Have a look at the following little HTML-shop.yml-generator: https://bedwarsrel.github.io/shop-generator/.
 Maybe this one helps you out a bit.
