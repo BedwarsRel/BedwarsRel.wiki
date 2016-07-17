@@ -9,7 +9,7 @@ Feel free to modify your `shop.yml` however you like it.
 
 ## General Structure
 
-`shop.yml` is a `YAML`-file. The `YAML`-layout has one very important thing to keep in mind: Indents being used for structuring the file always consist of two spaces (no tabs!).
+`shop.yml` is a `YAML`-file. The `YAML`-layout has one very important thing to keep in mind: Indents being used for structuring the file always consist of two spaces (no tabs!). If you experience any error, please paste your YAML file on [yamllint.com](http://www.yamllint.com) to check if your general structure is valid.
 
 ```yml
 shop:                                              # just something to start shop.yml
