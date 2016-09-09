@@ -1,0 +1,5 @@
+# General
+BedwarsRel integrates with the translation platform "[Crowdin](https://www.crowdin.com)". Wanna have the plugin in your language? Head over to [the project here](https://crowdin.com/project/bedwarsrel/) and propose some translations.
+
+# Custom localization just for you
+If you would like to use custom strings/messages being displayed to the players, you can create your fully customizes translation of the plugin. To start off, please [download the latest translations from Crowdin](https://crowdin.com/download/project/bedwarsrel.zip), then open that .ZIP-file. You'll find many locales there. Choose the one, you wanna use as a basic translation to start, then upload this file to your `plugins/BedwarsRel/locale/` directory. You can name the file however you want. Then edit your `config.yml` and set the locale to the name of that file (without the `.yml` part). Now BedwarsRel will use your custom locale and you can edit any string you find in that file.
