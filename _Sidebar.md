@@ -10,6 +10,7 @@
   - **Admin-Information**
     - [Commands](https://github.com/Yannici/bedwars-reloaded/wiki/Commands)
     - [Permissions](https://github.com/Yannici/bedwars-reloaded/wiki/Permissions)
+    - [Localization](https://github.com/Yannici/bedwars-reloaded/wiki/Localization)
     - [Updating the Plugin](https://github.com/Yannici/bedwars-reloaded/wiki/Updates)
 
   - **Useful Information**
