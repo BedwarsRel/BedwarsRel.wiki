@@ -136,7 +136,19 @@ You can find a list of enchantments (enchants) you can use on https://hub.spigot
 
 ### Potions
 
-#### Simple Way
+#### 1.8:
+*Example: Potion of Strength*
+```yml
+    - reward:
+      - type: POTION
+        damage: 8201
+      price:
+      - type: GOLD_INGOT
+        amount: 1
+```
+`damage` indicates the type of your potion. You can find the right ID on http://minecraft-ids.grahamedgecombe.com/potion-calculator (`metadata`)
+
+#### 1.9+: Simple Way
 
 *Example: Potion of Strength*
 ```yml
@@ -178,7 +190,7 @@ http://minecraft.gamepedia.com/Potion#Item_data
 ```
 Same works for other potions like `swiftness` or `regeneration` or `...`: `strong_swiftness` / `long_swiftness` / `...`
 
-#### Advanced Way
+#### 1.9+: Advanced Way
 
 For advanced users, there is a possibility to create potions with individual effects. You can add multiple effects with different durations and much more configuration options.
 
