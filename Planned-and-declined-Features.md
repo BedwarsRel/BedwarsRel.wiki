@@ -37,7 +37,6 @@
 | Spawner: Particles on Spawn | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Special Item: Alarm Clock | [#135](https://github.com/Yannici/bedwars-reloaded/issues/135) |
 | Special Item: Bomb | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
-| Special Item: Bridge Dispenser | [#257](https://github.com/Yannici/bedwars-reloaded/issues/257) |
 | Special Item: Guardian Dog | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
 | Special Item: Guardian Mob | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
 | Special Item: Mobile Shop | [#135](https://github.com/Yannici/bedwars-reloaded/issues/135) |
