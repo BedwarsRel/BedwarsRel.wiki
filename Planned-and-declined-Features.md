@@ -4,6 +4,7 @@
 | Endgame: Fireworks | [#375](https://github.com/Yannici/bedwars-reloaded/issues/375) | 1.3.4 |
 | Custom Shop | [#172](https://github.com/Yannici/bedwars-reloaded/issues/172) | 1.3.4 |
 | Arrowblocker | [#534] (https://github.com/BedwarsRel/BedwarsRel/issues/534) | 1.3.4 |
+| Special Item: Auto Bridge | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) | 1.3.5 |
 
 # Product Backlog (Requested Features)
 | Feature | Issue |
@@ -35,7 +36,6 @@
 | Spawner only when Player close | [#175](https://github.com/Yannici/bedwars-reloaded/issues/175) |
 | Spawner: Particles on Spawn | [#294](https://github.com/Yannici/bedwars-reloaded/issues/294) |
 | Special Item: Alarm Clock | [#135](https://github.com/Yannici/bedwars-reloaded/issues/135) |
-| Special Item: Auto Bridge | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
 | Special Item: Bomb | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
 | Special Item: Bridge Dispenser | [#257](https://github.com/Yannici/bedwars-reloaded/issues/257) |
 | Special Item: Guardian Dog | [#193](https://github.com/Yannici/bedwars-reloaded/issues/193) |
