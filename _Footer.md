@@ -1,1 +1,1 @@
-&copy; 2016 by [Yannici](https://github.com/Yannici). All rights reserved.
+&copy; 2016 by [BedwarsRel](https://github.com/BedwarsRel). All rights reserved.
