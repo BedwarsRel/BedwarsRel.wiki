@@ -1,5 +1,6 @@
 - **Setup**
   - [Step by Step Instructions](https://github.com/BedwarsRel/BedwarsRel/wiki/Instructions)
+  - [FAQ](https://github.com/BedwarsRel/BedwarsRel/wiki/FAQ)
 
 - **Further Details**
 
