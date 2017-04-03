@@ -22,7 +22,7 @@ This is caused by your server settings or another plugin. Try to set `spawn-prot
 
 ***
 
-**I want to modify the locale files**
+### **I want to modify the locale files**
 
 You can find all information about this here: [https://github.com/BedwarsRel/BedwarsRel/wiki/Localization](https://github.com/BedwarsRel/BedwarsRel/wiki/Localization)
 
