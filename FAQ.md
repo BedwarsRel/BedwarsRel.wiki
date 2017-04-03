@@ -16,6 +16,12 @@ This is caused by your server settings. Just set `spawn-protection=0` in your `s
 
 ***
 
+### **I cannot place any blocks**
+
+This is caused by your server settings or another plugin. Try to set `spawn-protection=0` in your `server.properties` and if you are using WorldGuard, please check on its region flags.
+
+***
+
 **I want to modify the locale files**
 
 You can find all information about this here: [https://github.com/BedwarsRel/BedwarsRel/wiki/Localization](https://github.com/BedwarsRel/BedwarsRel/wiki/Localization)
